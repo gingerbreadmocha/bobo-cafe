@@ -2,7 +2,12 @@
 
 *A cozy cat café website built with React, Tailwind CSS, and a whole lot of purr-sonality.*
 
-![Bobo Cafe Banner](./preview.png)
+<img width="2180" height="1086" alt="image" src="https://github.com/user-attachments/assets/540ada41-4fee-4f88-ba56-1caab0d27453" />
+<img width="2162" height="1086" alt="image" src="https://github.com/user-attachments/assets/97855be0-eaee-47db-8af0-44aa13ca2eb4" />
+<img width="2175" height="1086" alt="image" src="https://github.com/user-attachments/assets/584c4927-69a9-4078-b07f-1be9535f622a" />
+<img width="2163" height="1085" alt="image" src="https://github.com/user-attachments/assets/87107997-47a6-4738-982e-042ff7a88b62" />
+
+
 
 ## ✨ About
 
